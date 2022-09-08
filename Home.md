@@ -39,3 +39,5 @@
 <p><b>Resolution: </b>0.15mm</p>
 <p><b>Infill: </b>5%</p>
 <p><b>Filament material: </b>PLA</p>
+<br>
+<h2 align="center"><i><a href="https://github.com/AnzorAslanukov/Tank_1-24_Scale_WW1_British_Landship/wiki/Tank_1-24_Scale_WW1_British_Landship-Pre-Assembly-Recommendations">Instructions for model assembly</a></i></h2>
