@@ -135,13 +135,12 @@
 
 <h1 align="center"><b>You should now be complete!</b></h1>
 
-<h1><b>Extra Modifications</b></h1>
 <div align="center"><img width="700" src="https://user-images.githubusercontent.com/28789371/189179187-070101e8-8cb9-4c57-8bf1-053d6bc2a483.jpg">
 <h1><b>Extra Modifications</b></h1>
 <p>This model was my test one so I printed the pieces in multiple colors to avoid wasting good filament. I painted the whole thing in white primer and let it dry and cure for 24 hours. After that, I painted it in matte brown, but you can choose whatever color you like.</p>
 
 <div align="center"><img width="700" src="https://user-images.githubusercontent.com/28789371/189179486-e7e46ce2-e94e-4d25-8b48-bad5115bed61.jpg">
-<h1 align="center"><b>Finished Product</b></h1>
+<h2 align="center"><b>Finished Product</b></h2>
 <p>Once the model has been painted with one color, you can choose to paint the details however you like!</p>
 
 <div align="center"><img width="700" src="https://user-images.githubusercontent.com/28789371/189179730-68112ef4-39cf-44fa-898f-dcacb872aac9.jpg">
