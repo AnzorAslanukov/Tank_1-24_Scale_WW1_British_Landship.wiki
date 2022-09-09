@@ -41,4 +41,4 @@
 <p><b>Infill: </b>5%</p>
 <p><b>Filament material: </b>PLA</p>
 <br>
-<h2 align="center"><i><a href="https://github.com/AnzorAslanukov/Tank_1-24_Scale_WW1_British_Landship/wiki/Tank_1-24_Scale_WW1_British_Landship-Assembly-Instructions#step-by-step-guide-on-assembling-tank_1-24_scale_ww1_british_landship">Instructions for model assembly</a></i></h2>
+<h2 align="center"><i><a href="https://github.com/AnzorAslanukov/Tank_1-24_Scale_WW1_British_Landship/wiki/Assembly-Instructions">Instructions for model assembly</a></i></h2>
