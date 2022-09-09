@@ -1,5 +1,5 @@
 <h1 align="center"><b>Welcome to the Tank_1-24_Scale_WW1_British_Landship wiki!</b></h1>
-<h2 align="center"><i><a href="https://github.com/AnzorAslanukov/Tank_1-24_Scale_WW1_British_Landship/wiki/Tank_1-24_Scale_WW1_British_Landship-Assembly-Instructions#step-by-step-guide-on-assembling-tank_1-24_scale_ww1_british_landship">Instructions for model assembly</a></i></h2>
+<h2 align="center"><i><a href="https://github.com/AnzorAslanukov/Tank_1-24_Scale_WW1_British_Landship/wiki/Assembly-Instructions">Instructions for model assembly</a></i></h2>
 <h2 align="center"><i><a href="https://github.com/AnzorAslanukov/Tank_1-24_Scale_WW1_British_Landship/wiki/Tank_1-24_Scale_WW1_British_Landship-Gallery">Check out the gallery!</a></i></h2>
 <p align="center">
     <img src="https://user-images.githubusercontent.com/28789371/188991580-bdd39324-5b9f-4b46-ba61-299a36109f74.png">
